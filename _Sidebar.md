@@ -4,11 +4,11 @@ Deze sprint gaan wij verder werken aan onze website voor INK. In deze wiki kan j
 
 ***
 
-[🖤 Analyseren](https://github.com/anoukbruinn/INK-lets-jam-webapplicatie/wiki/Analyseren)
-[💛Ontwerpen](https://github.com/anoukbruinn/INK-lets-jam-webapplicatie/wiki/Ontwerpen)
-[🖤Bouwen](https://github.com/anoukbruinn/INK-lets-jam-webapplicatie/wiki/Bouwen)
-[💛Integreren](https://github.com/anoukbruinn/INK-lets-jam-webapplicatie/wiki/Integreren)
-[🖤Testen](https://github.com/anoukbruinn/INK-lets-jam-webapplicatie/wiki/Testen)
+* [🖤 Analyseren](https://github.com/anoukbruinn/INK-lets-jam-webapplicatie/wiki/Analyseren)
+* [💛Ontwerpen](https://github.com/anoukbruinn/INK-lets-jam-webapplicatie/wiki/Ontwerpen)
+* [🖤Bouwen](https://github.com/anoukbruinn/INK-lets-jam-webapplicatie/wiki/Bouwen)
+* [💛Integreren](https://github.com/anoukbruinn/INK-lets-jam-webapplicatie/wiki/Integreren)
+* [🖤Testen](https://github.com/anoukbruinn/INK-lets-jam-webapplicatie/wiki/Testen)
 
 
 ***
