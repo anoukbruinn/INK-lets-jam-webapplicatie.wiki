@@ -1,5 +1,5 @@
 
-💛 🖤 💛 🖤 💛 🖤 💛 🖤 💛 🖤 💛 🖤 💛 🖤 💛 🖤 💛 🖤 
+💛 🖤 💛 🖤 💛 🖤 💛 🖤 💛 🖤 💛 🖤 💛 🖤 💛 
 Welkom bij mijn wiki voor sprint 17! 
 Deze sprint gaan wij verder werken aan onze website voor INK. In deze wiki kan je het proces volgen van onze samenwerking
 
